@@ -1,0 +1,44 @@
+<svg width="880" height="172" viewBox="0 0 880 172" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Left Panel: Engineering Footprint -->
+  <rect x="0" y="0" width="430" height="172" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="24" y="30" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700">Engineering Footprint</text>
+  <text x="24" y="48" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">VERIFIED GITHUB &amp; HUGGING FACE METRICS</text>
+
+  <!-- 2x2 Metric Grid -->
+  <text x="24" y="84" fill="#818CF8" font-family="system-ui, sans-serif" font-size="22" font-weight="800">29 / 29</text>
+  <text x="24" y="101" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11.5">Original Repositories (0 Forks)</text>
+
+  <text x="225" y="84" fill="#38BDF8" font-family="system-ui, sans-serif" font-size="22" font-weight="800">95.0%</text>
+  <text x="225" y="101" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11.5">GriceBench Cooperative Rate</text>
+
+  <text x="24" y="138" fill="#C084FC" font-family="system-ui, sans-serif" font-size="22" font-weight="800">12 Pkgs</text>
+  <text x="24" y="155" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11.5">Enforced TS Monorepo Agent</text>
+
+  <text x="225" y="138" fill="#34D399" font-family="system-ui, sans-serif" font-size="22" font-weight="800">3 Models</text>
+  <text x="225" y="155" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11.5">Published on Hugging Face</text>
+
+  <!-- Right Panel: Primary Language Breakdown -->
+  <rect x="450" y="0" width="430" height="172" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="474" y="30" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700">Repository Language Mix</text>
+  <text x="474" y="48" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">ACROSS 27 LANGUAGE-TAGGED REPOSITORIES</text>
+
+  <!-- Segmented Progress Bar (width 382px) -->
+  <!-- Python 15/27 = 55.6% (212px) | TS 6/27 = 22.2% (85px) | JS+HTML 4/27 = 14.8% (57px) | Go+NB 2/27 = 7.4% (28px) -->
+  <rect x="474" y="68" width="212" height="10" rx="3" fill="#3B82F6"/>
+  <rect x="688" y="68" width="85" height="10" rx="3" fill="#38BDF8"/>
+  <rect x="775" y="68" width="55" height="10" rx="3" fill="#FACC15"/>
+  <rect x="832" y="68" width="24" height="10" rx="3" fill="#2DD4BF"/>
+
+  <!-- Legend -->
+  <circle cx="480" cy="105" r="5" fill="#3B82F6"/>
+  <text x="492" y="109" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">Python</text>
+  <text x="615" y="109" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">15 repos (55.6%)</text>
+
+  <circle cx="480" cy="127" r="5" fill="#38BDF8"/>
+  <text x="492" y="131" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">TypeScript</text>
+  <text x="615" y="131" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">6 repos (22.2%)</text>
+
+  <circle cx="480" cy="149" r="5" fill="#FACC15"/>
+  <text x="492" y="153" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">JS / Go / Web</text>
+  <text x="615" y="153" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">6 repos (22.2%)</text>
+</svg>

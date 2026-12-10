@@ -1,190 +1,232 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Pushkar+%F0%9F%91%8B;I+build+AI+systems+that+ship;Agents+%7C+LLM+Infra+%7C+Full-Stack+SaaS;Research-grade+ML+%E2%86%92+Production-grade+code" alt="Typing SVG" />
+<img src="./assets/hero-banner.svg" alt="Pushkar Prabhath Rayana — AI Systems Engineer" width="100%" />
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=PushkarPrabhath27&color=6c63ff&style=flat-square&label=Profile+Views)
-[![GitHub followers](https://img.shields.io/github/followers/PushkarPrabhath27?label=Follow&style=flat-square&color=6c63ff)](https://github.com/PushkarPrabhath27)
-![GitHub Pro](https://img.shields.io/badge/GitHub-Pro-6c63ff?style=flat-square&logo=github)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=720&lines=Research-grade+ML+%E2%86%92+Production-grade+systems;LLM+Infrastructure+%7C+Autonomous+Agents+%7C+Multi-Tenant+SaaS;29+Original+Repositories+%E2%80%A2+3+Published+Hugging+Face+Checkpoints" alt="Typing SVG" />
 
+<br/>
+
+[![Profile Views](https://komarev.com/ghpvc/?username=PushkarPrabhath27&color=6366F1&style=for-the-badge&label=Profile+Views)](https://github.com/PushkarPrabhath27)
+[![GitHub Followers](https://img.shields.io/github/followers/PushkarPrabhath27?label=Followers&style=for-the-badge&color=0EA5E9&logo=github)](https://github.com/PushkarPrabhath27)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Pushkar27-FACC15?style=for-the-badge)](https://huggingface.co/Pushkar27)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pushkar-prabhath/)
+[![Email](https://img.shields.io/badge/Email-Contact-EF4444?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pushkarprabhathrayana@gmail.com)
+
+</div>
+
+---
+
+## 🦅 Bird's-Eye View
+
+<div align="center">
+  <img src="./assets/engineering-pillars.svg" alt="Core Engineering Pillars" width="100%" />
 </div>
 
 <br/>
 
-## 👨‍💻 About Me
+I'm **Pushkar Prabhath Rayana** — an AI Systems & Full-Stack Engineer who bridges **applied ML research** and **production-grade software engineering**. I don't ship throwaway notebooks: my flagship repositories carry enforced monorepo boundaries, multi-tenant database isolation, Kubernetes manifests, CI pipelines, and published model weights.
 
-I'm **Pushkar Prabhath Rayana** — an engineer who works across the full stack of modern AI: from **fine-tuning and benchmarking language models** at the research level, to shipping **production SaaS platforms** with real architecture (multi-tenancy, Redis pub/sub, Kubernetes manifests), to building **autonomous agents** that plan, act, and recover from failure on their own.
-
-I don't just prototype ideas — I ship them with the documentation, testing, licensing, and CI/CD that real engineering teams expect. Every flagship repo below carries `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, Docker/K8s configs, and architecture diagrams, because a project isn't finished when it works — it's finished when someone else can understand, run, and extend it.
-
-```txt
+```ts
 const pushkar = {
-  focus: ["LLM Infrastructure", "Agentic Systems", "Healthcare AI", "Applied NLP Research"],
-  currentlyBuilding: "SmartRoute — a local-first, adaptive LLM router",
-  currentlyExploring: "Multi-agent orchestration & retrieval-augmented reasoning",
-  philosophy: "Ship it production-shaped, or don't ship it",
-};
+  focus: ["LLM Infrastructure", "Autonomous Agents", "Applied NLP & Healthcare AI", "Multi-Tenant SaaS"],
+  currentlyBuilding: "SmartRoute — local-first adaptive LLM router with EMA reputation scoring",
+  publishedModels: "GriceBench (DeBERTa-v3 + T5 + DPO) — 95.0% cooperative response rate on Hugging Face",
+  engineeringBar: "Ship it production-shaped (CI, Docker/K8s, architecture docs, strict types), or don't ship it.",
+} as const;
 ```
 
-<br/>
+---
 
-## 🚀 Flagship Projects
+## 🗺️ System & Research Architecture
 
-> A curated walkthrough of the most substantial, deeply-documented work in my repositories — not just a list, but the story of what each one does and why it exists.
+```mermaid
+flowchart LR
+    A["🧬 Research & Fine-Tuning<br/>DeBERTa-v3 • T5 • DPO • Prophet • PyTorch"] --> B["⚡ Agentic & LLM Infra<br/>SmartRoute • 12-Pkg Browser Agent • Multi-Agent RAG"]
+    B --> C["🏗️ Production Delivery<br/>Go + Chi • Next.js • PostgreSQL • Redis • Kubernetes"]
+    C --> D["📊 Real-World Domains<br/>Healthcare SaaS • Thalassemia Care • Clinical Genomics • ETL"]
 
-### 🧭 [SmartRoute](https://github.com/PushkarPrabhath27/SmartLLMRouter) — Adaptive LLM Routing, Local-First
-A Python library — not a gateway, not a proxy — that you `pip install` and `import`. It classifies incoming prompts with a **9-feature heuristic classifier** (no embeddings, no network calls), routes them across OpenAI / Anthropic / Groq, and **learns from implicit feedback** using per-project EMA reputation scoring across `(task_type, complexity, model_tier)`. Every decision ships with a human-readable explanation. All learning happens in a local SQLite file — zero telemetry, zero cloud dependency.
-`Python` · `MIT` · Active development (Phase-based roadmap, CI configured)
+    style A fill:#1e1b4b,stroke:#6366f1,color:#f8fafc
+    style B fill:#0c2d48,stroke:#38bdf8,color:#f8fafc
+    style C fill:#2e1065,stroke:#a855f7,color:#f8fafc
+    style D fill:#0f172a,stroke:#334155,color:#e2e8f0
+```
 
-### 🌐 [Ai-Browser-Agent](https://github.com/PushkarPrabhath27/Ai-Browser-Agent) — Autonomous Web Agent
-An embeddable AI agent engineered as a **12-package npm workspace monorepo** with enforced architectural boundaries (`dependency-cruiser`), strict TypeScript, ESLint, and Husky pre-push hooks. Built to understand, plan, and execute multi-step browser tasks with **reliable action grounding, verification, and automatic recovery** — with full execution traces for auditability.
-`TypeScript` · `MIT` · Monorepo architecture
+---
 
-### 🩸 [RaktaSetu NOOR](https://github.com/PushkarPrabhath27/AiForGood) — AI for Thalassemia Care
-Built for the AI-for-Good Hackathon, this is a genuinely clever piece of applied ML: **Facebook Prophet** forecasts each patient's hemoglobin decay curve to predict transfusion dates *weeks in advance*, while **CUSUM anomaly detection** flags early signs of alloimmunization. On the logistics side, **Google OR-Tools** powers a city-wide blood bank inventory grid with expiry-aware matching. Deployed via AWS Amplify + ECR with a working CI pipeline.
-`Python` · `Next.js 14` · `FastAPI` · Prophet · OR-Tools · Deployed
+## 🚀 Flagship Systems
 
-### 🏥 [MediGuard](https://github.com/PushkarPrabhath27/MediGaurd) — Predictive Maintenance SaaS
-A multi-tenant healthcare platform that predicts **medical equipment failure before it happens**. Full production shape: Go + Chi backend, Next.js 16 + React 19 frontend, PostgreSQL, Redis, Docker Compose *and* Kubernetes manifests, plus a demo video and seeded demo tenant for instant evaluation.
-`Go` · `Next.js` · `PostgreSQL` · `Redis` · `Kubernetes`
-
-### 🏨 [MediFlow](https://github.com/PushkarPrabhath27/MediFlow) — Real-Time Hospital Asset Sharing
-Solves equipment hoarding in hospitals with **live availability boards** and a structured inter-department sharing workflow. Redis-backed WebSockets keep every department in sync in real time; JWT auth and `tenant_id`-scoped isolation make it safe for multi-hospital deployments.
-`Go 1.23` · `Next.js 15` · `PostgreSQL 16` · `Redis 7`
-
-### 🧬 [Research Model — GriceBench](https://github.com/PushkarPrabhath27/Research-Model) — Published NLP Research
-My most research-heavy project: a **detect → repair → generate** pipeline that operationalizes Paul Grice's Maxims of Cooperative Conversation for dialogue systems. Fine-tuned **DeBERTa-v3** for violation detection (0.955 macro F1), **T5** for repair, and **DPO** for generation — achieving a **95.0% cooperative response rate**, beating Mistral-7B-Instruct (89.1%) and GPT-2 baseline (83.8%). Three model checkpoints are published on Hugging Face with full model cards, environmental-impact reporting, and quick-start code.
-`Python` · DeBERTa-v3 · T5 · DPO/LoRA · [🤗 Models on Hugging Face](https://huggingface.co/Pushkar27)
-
-### 🔬 [Research Cross-Pollination Engine](https://github.com/PushkarPrabhath27/ResearchCrossPollinationEngine) — Multi-Agent Discovery
-An agentic RAG platform designed to find breakthrough ideas by connecting techniques across *unrelated* scientific fields. A **4-agent LangChain swarm** (Domain Specialist, Cross-Domain Explorer, Methodology Translator, Scientific Critic) works over a Chroma vector store of scientific abstracts, scoring hypotheses on a custom **Novelty–Feasibility–Impact** formula.
-`Python` · `LangChain` · `ChromaDB` · `Apache 2.0`
-
-### 🧫 [MechVUS-Agentic-ACMG](https://github.com/PushkarPrabhath27/MechVUS-Agentic-ACMG) — Agentic Genomics
-An autonomous pipeline for resolving genetic **Variants of Uncertain Significance (VUS)** — combining mechanistic modeling, **Monte Carlo uncertainty simulation**, and LLM-driven ACMG classification for clinical genetics workflows.
-`Python` · Monte Carlo simulation · LLM classification
-
-### 💎 [NFT_TrustScore](https://github.com/PushkarPrabhath27/NFT_TrustScore) — Web3 Trust & Fraud Analytics
-An AI-powered dashboard for NFT smart contract analysis: trust scoring, risk analysis, live price/market data, and automated fraud detection, wrapped in a polished React + MUI interface backed by Ethers.js and OpenSea/Alchemy APIs.
-`JavaScript` · `React` · `Node.js/Express` · `Ethers.js`
-
-### 🗣️ [LaymanSQL](https://github.com/PushkarPrabhath27/LaymanSQL) — Natural Language → SQL
-A no-code Flask tool that converts plain-English queries into database operations using NLTK — with multi-language support (English, Hindi, Bengali) so non-technical users can query data without ever touching SQL.
-`Python` · `Flask` · `NLTK`
-
-<br/>
-
-## 🗂️ More Projects Worth a Look
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧭 <a href="https://github.com/PushkarPrabhath27/SmartLLMRouter">SmartRoute</a> <code>Python</code></h3>
+      <p><strong>Adaptive LLM Routing, Local-First.</strong> An embeddable Python library (not a proxy) using a <strong>9-feature heuristic classifier</strong> (zero embeddings/network overhead) to route prompts across OpenAI, Anthropic &amp; Groq.</p>
+      <ul>
+        <li>Per-project <strong>EMA reputation learning</strong> in local SQLite</li>
+        <li>Human-readable routing explanations + CI pipeline</li>
+      </ul>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+      <img src="https://img.shields.io/badge/License-MIT-22C55E?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 <a href="https://github.com/PushkarPrabhath27/Ai-Browser-Agent">Ai-Browser-Agent</a> <code>TypeScript</code></h3>
+      <p><strong>Autonomous Web Agent Monorepo.</strong> Engineered as a <strong>12-package npm workspace</strong> with enforced architectural boundaries via <code>dependency-cruiser</code>, strict TypeScript, ESLint, and Husky.</p>
+      <ul>
+        <li>Plans &amp; executes multi-step browser workflows</li>
+        <li>Reliable action grounding, recovery &amp; full audit traces</li>
+      </ul>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Monorepo-12_Packages-6366F1?style=flat-square" />
+      <img src="https://img.shields.io/badge/License-MIT-22C55E?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧬 <a href="https://github.com/PushkarPrabhath27/Research-Model">GriceBench</a> <code>NLP Research</code></h3>
+      <p><strong>Detect → Repair → Generate Dialogue Pipeline.</strong> Operationalizes Grice's Maxims using fine-tuned <strong>DeBERTa-v3</strong> (0.955 macro F1), <strong>T5</strong> repair, and <strong>DPO</strong> generation.</p>
+      <ul>
+        <li><strong>95.0% cooperative rate</strong> (beats Mistral-7B at 89.1%)</li>
+        <li><a href="https://huggingface.co/Pushkar27">3 checkpoints published on Hugging Face</a></li>
+      </ul>
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+      <img src="https://img.shields.io/badge/DPO_%2F_LoRA-FACC15?style=flat-square&logo=huggingface&logoColor=black" />
+      <img src="https://img.shields.io/badge/F1-0.955-38BDF8?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🩸 <a href="https://github.com/PushkarPrabhath27/AiForGood">RaktaSetu NOOR</a> <code>Healthcare AI</code></h3>
+      <p><strong>AI for Thalassemia Care (AI-for-Good).</strong> Uses <strong>Prophet</strong> to forecast patient hemoglobin decay weeks ahead and <strong>CUSUM</strong> to flag early alloimmunization.</p>
+      <ul>
+        <li><strong>Google OR-Tools</strong> expiry-aware blood bank grid</li>
+        <li>Deployed via AWS Amplify + ECR with CI</li>
+      </ul>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/Next.js_14-000000?style=flat-square&logo=next.js&logoColor=white" />
+      <img src="https://img.shields.io/badge/AWS-Amplify_%2B_ECR-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏥 <a href="https://github.com/PushkarPrabhath27/MediGaurd">MediGuard</a> <code>Go + K8s SaaS</code></h3>
+      <p><strong>Predictive Medical Equipment Maintenance.</strong> Multi-tenant healthcare SaaS predicting equipment failures before downtime occurs.</p>
+      <ul>
+        <li>Go + Chi backend, Next.js 16 + React 19 frontend</li>
+        <li>PostgreSQL, Redis, Docker Compose &amp; <strong>Kubernetes manifests</strong></li>
+      </ul>
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏨 <a href="https://github.com/PushkarPrabhath27/MediFlow">MediFlow</a> <code>Real-Time SaaS</code></h3>
+      <p><strong>Hospital Asset Sharing Platform.</strong> Eliminates equipment hoarding with live availability boards and structured inter-department workflows.</p>
+      <ul>
+        <li><strong>Redis-backed WebSockets</strong> for real-time sync</li>
+        <li>JWT auth + strict <code>tenant_id</code> multi-hospital isolation</li>
+      </ul>
+      <img src="https://img.shields.io/badge/Go_1.23-00ADD8?style=flat-square&logo=go&logoColor=white" />
+      <img src="https://img.shields.io/badge/Redis_7-DC382D?style=flat-square&logo=redis&logoColor=white" />
+      <img src="https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=next.js&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary><strong>Click to expand the full build log →</strong></summary>
+<summary><strong>🔬 More Notable Systems (4 Additional Flagship Builds) →</strong></summary>
 
 <br/>
 
-| Project | What it does | Stack |
+| System | Architecture & Highlights | Stack |
 |---|---|---|
-| [**ai-engineering-from-scratch**](https://github.com/PushkarPrabhath27/ai-engineering-from-scratch) | Personal deep-dive rebuilding AI/ML fundamentals from first principles | Python |
-| [**Secure-Chatroom**](https://github.com/PushkarPrabhath27/Secure-Chatroom) | Encrypted real-time chat application | Python |
-| [**BI-Pipeline-with-Anomaly-Detection**](https://github.com/PushkarPrabhath27/BI-Pipeline-with-Anomaly-Detection) | End-to-end ETL pipeline: ingestion → validation → outlier detection (Z-score/Isolation Forest) → warehouse schema | Python |
-| [**OOID_OpsIntelligence**](https://github.com/PushkarPrabhath27/OOID_OpsIntelligence) | ETL pipeline modeling oilfield production data (star schema) with Power BI/Streamlit KPI dashboards | Python, PostgreSQL |
-| [**earthquake-rescue-env**](https://github.com/PushkarPrabhath27/earthquake-rescue-env) | Reinforcement-learning simulation: drone + ground rover coordinating post-earthquake victim rescue | Python |
-| [**EduSynth**](https://github.com/PushkarPrabhath27/EduSynth) | Enterprise-grade autonomous media synthesis platform for educational content generation | Python |
-| [**AmazonProduct-Categorization-NLP**](https://github.com/PushkarPrabhath27/AmazonProduct-Categorization-Using-NLP-and-Transformer-Models) | Transformer-based text classification system for automatic e-commerce product categorization | Python/NLP |
-| [**ImageAnalysis (FrameAnalysis)**](https://github.com/PushkarPrabhath27/ImageAnalysis) | Custom CNN (PyTorch) + annotation interface for high-accuracy binary image segmentation | Python, PyTorch |
-| [**AnovaAnalysis**](https://github.com/PushkarPrabhath27/AnovaAnalysis) | Flask app for ANOVA and statistical analysis with automated variable detection & visualization | Python, Flask |
-| [**NFT-TrueMarketPriceAL**](https://github.com/PushkarPrabhath27/NFT-TrueMarketPriceAL) | Seller trust evaluation + dynamic price prediction system | TypeScript |
-| [**WEB-for-ALL**](https://github.com/PushkarPrabhath27/WEB-for-ALL) | Real-time accessibility engine: converts text/speech/image/video into accessible formats using CV + NLP + audio processing | JavaScript |
-| [**AV.SC.U4CSE23135**](https://github.com/PushkarPrabhath27/AV.SC.U4CSE23135) | Full-stack implementation across all project stages (coursework) | TypeScript |
-| [**Pushkar_Portfolio / Portfolio**](https://github.com/PushkarPrabhath27/Pushkar_Portfolio) | Personal portfolio website(s) | TypeScript |
-| [**Metamorphack**](https://github.com/PushkarPrabhath27/Metamorphack) | Hackathon project | — |
-| [**sql_interpreter / sqlhelper / bugsss**](https://github.com/PushkarPrabhath27/sqlhelper) | Early scratch projects from my NL→SQL learning journey — the seeds that grew into LaymanSQL | Python |
+| [**Research Cross-Pollination Engine**](https://github.com/PushkarPrabhath27/ResearchCrossPollinationEngine) | 4-agent LangChain swarm over ChromaDB connecting techniques across unrelated scientific fields using a Novelty–Feasibility–Impact scoring formula | `Python` · `LangChain` · `ChromaDB` · `Apache 2.0` |
+| [**MechVUS-Agentic-ACMG**](https://github.com/PushkarPrabhath27/MechVUS-Agentic-ACMG) | Autonomous clinical genomics pipeline resolving Variants of Uncertain Significance (VUS) via Monte Carlo simulation + LLM ACMG classification | `Python` · `Monte Carlo` · `LLM` |
+| [**NFT_TrustScore**](https://github.com/PushkarPrabhath27/NFT_TrustScore) | Smart contract trust scoring, risk analytics & automated fraud detection dashboard powered by Ethers.js and OpenSea/Alchemy APIs | `React` · `Node/Express` · `Ethers.js` |
+| [**LaymanSQL**](https://github.com/PushkarPrabhath27/LaymanSQL) | No-code natural-language-to-SQL engine with multi-language support (English, Hindi, Bengali) using NLTK | `Python` · `Flask` · `NLTK` |
 
 </details>
 
+<details>
+<summary><strong>🗂️ Full Engineering Build Log (15 Additional Repositories) →</strong></summary>
+
 <br/>
+
+| Category | Project | What It Does | Stack |
+|---|---|---|---|
+| **AI / ML & RL** | [**ai-engineering-from-scratch**](https://github.com/PushkarPrabhath27/ai-engineering-from-scratch) | Rebuilding core AI/ML architectures and mechanics from first principles | `Python` |
+| **AI / ML & RL** | [**earthquake-rescue-env**](https://github.com/PushkarPrabhath27/earthquake-rescue-env) | Multi-agent RL simulation coordinating drone + ground rover post-earthquake rescue | `Python` |
+| **AI / ML & RL** | [**EduSynth**](https://github.com/PushkarPrabhath27/EduSynth) | Autonomous media synthesis platform for educational content generation | `Python` |
+| **AI / ML & RL** | [**ImageAnalysis (FrameAnalysis)**](https://github.com/PushkarPrabhath27/ImageAnalysis) | Custom PyTorch CNN + annotation interface for binary image segmentation | `Python` · `PyTorch` |
+| **AI / ML & RL** | [**AmazonProduct-Categorization**](https://github.com/PushkarPrabhath27/AmazonProduct-Categorization-Using-NLP-and-Transformer-Models) | Transformer-based text classification for e-commerce product categorization | `Python` · `NLP` |
+| **AI / ML & RL** | [**WEB-for-ALL**](https://github.com/PushkarPrabhath27/WEB-for-ALL) | Real-time accessibility engine converting text/speech/video via CV + NLP | `JavaScript` |
+| **Data & ETL** | [**BI-Pipeline-with-Anomaly-Detection**](https://github.com/PushkarPrabhath27/BI-Pipeline-with-Anomaly-Detection) | End-to-end ETL pipeline with Z-score & Isolation Forest outlier detection | `Python` |
+| **Data & ETL** | [**OOID_OpsIntelligence**](https://github.com/PushkarPrabhath27/OOID_OpsIntelligence) | Oilfield production star-schema ETL with Power BI / Streamlit KPI dashboards | `Python` · `PostgreSQL` |
+| **Data & ETL** | [**AnovaAnalysis**](https://github.com/PushkarPrabhath27/AnovaAnalysis) | Flask statistical analysis app with automated ANOVA variable detection | `Python` · `Flask` |
+| **Full-Stack & Web** | [**Secure-Chatroom**](https://github.com/PushkarPrabhath27/Secure-Chatroom) | Encrypted real-time chatroom application | `Python` |
+| **Full-Stack & Web** | [**NFT-TrueMarketPriceAL**](https://github.com/PushkarPrabhath27/NFT-TrueMarketPriceAL) | Seller trust evaluation and dynamic price prediction system | `TypeScript` |
+| **Full-Stack & Web** | [**Pushkar_Portfolio**](https://github.com/PushkarPrabhath27/Pushkar_Portfolio) / [**Portfolio**](https://github.com/PushkarPrabhath27/Portfolio) | Personal portfolio web applications | `TypeScript` |
+| **Full-Stack & Web** | [**AV.SC.U4CSE23135**](https://github.com/PushkarPrabhath27/AV.SC.U4CSE23135) | Full-stack staged engineering implementation | `TypeScript` |
+| **Hackathon / Roots** | [**Metamorphack**](https://github.com/PushkarPrabhath27/Metamorphack) | Hackathon build | `Full-Stack` |
+| **Hackathon / Roots** | [**sqlhelper**](https://github.com/PushkarPrabhath27/sqlhelper) / [**sql_interpreter**](https://github.com/PushkarPrabhath27/sql_interpreter) / [**bugsss**](https://github.com/PushkarPrabhath27/bugsss) | Early NL→SQL prototypes that evolved into LaymanSQL | `Python` |
+
+</details>
+
+---
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-**Languages**
-<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+<img src="https://skillicons.dev/icons?i=py,ts,js,go,pytorch,react,nextjs,fastapi,flask,postgres,redis,docker,kubernetes,aws,git,linux&perline=8" alt="Tech Stack Icons" />
 
-**AI / ML**
-<br/>
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/🤗%20Hugging%20Face-FFD21E?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white)
+<br/><br/>
 
-**Frameworks & Frontend**
-<br/>
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-
-**Data & Infra**
-<br/>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-FACC15?style=flat-square&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
 </div>
 
-<br/>
+---
 
-## 📊 GitHub Stats
+## 📊 Engineering Footprint & GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=PushkarPrabhath27&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=1800" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PushkarPrabhath27&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="Top Languages" />
+<img src="./assets/language-and-impact.svg" alt="Engineering Footprint & Language Mix" width="100%" />
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=PushkarPrabhath27&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PushkarPrabhath27&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph" />
+<img src="https://streak-stats.demolab.com/?user=PushkarPrabhath27&theme=tokyonight&hide_border=true&background=0F172A&ring=6366F1&fire=38BDF8&currStreakLabel=93C5FD" alt="GitHub Streak" />
 
 </div>
 
-> 💡 These cards are served by free community tools (`github-readme-stats`, `streak-stats.demolab.com`). They occasionally rate-limit and show a broken-image icon for a few minutes — refreshing the page almost always fixes it. If a card stays broken for you specifically, it's usually because it hasn't cached your username yet on first load; give it one refresh.
+---
 
-<br/>
-
-## 🏆 Achievements
+## 🏆 Highlights & Let's Connect
 
 <div align="center">
 
-<img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="80" alt="Pull Shark" title="Pull Shark"/>
+<img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="72" alt="Pull Shark" title="Pull Shark" />
 
-</div>
+<br/><br/>
 
-<br/>
-
-## 📫 Let's Connect
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pushkarprabhatharayana@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pushkar-prabhath/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PushkarPrabhath27)
-[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Pushkar27-FFD21E?style=for-the-badge)](https://huggingface.co/Pushkar27)
-
-</div>
+[![Email](https://img.shields.io/badge/Email-pushkarprabhathrayana%40gmail.com-EF4444?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pushkarprabhathrayana@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pushkar_Prabhath-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pushkar-prabhath/)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Pushkar27-FACC15?style=for-the-badge)](https://huggingface.co/Pushkar27)
+[![GitHub](https://img.shields.io/badge/GitHub-PushkarPrabhath27-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PushkarPrabhath27)
 
 <br/>
 
-<div align="center">
+*"Ship it production-shaped, or don't ship it."*
 
-*"Ship it production-shaped, or don't ship it."* 
 </div>

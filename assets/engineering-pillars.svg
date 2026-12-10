@@ -1,0 +1,43 @@
+<svg width="880" height="196" viewBox="0 0 880 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Card 1: LLM Infra & Agents -->
+  <rect x="0" y="0" width="282" height="196" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="282" height="4" rx="2" fill="#6366F1"/>
+  <rect x="20" y="20" width="34" height="34" rx="8" fill="#1E1B4B" stroke="#4F46E5" stroke-opacity="0.5"/>
+  <text x="37" y="42" text-anchor="middle" fill="#818CF8" font-family="system-ui, sans-serif" font-size="16" font-weight="700">⚡</text>
+  <text x="64" y="34" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700">LLM Infra &amp; Agents</text>
+  <text x="64" y="51" fill="#818CF8" font-family="ui-monospace, monospace" font-size="11">ROUTING • ORCHESTRATION</text>
+  <text x="20" y="78" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12.5">• Local-first adaptive LLM router</text>
+  <text x="20" y="98" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12.5">• 12-pkg TS browser agent monorepo</text>
+  <text x="20" y="118" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12.5">• Multi-agent RAG &amp; ACMG genomics</text>
+  <line x1="20" y1="142" x2="262" y2="142" stroke="#1E293B" stroke-width="1"/>
+  <text x="20" y="162" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">SmartRoute • Ai-Browser-Agent</text>
+  <text x="20" y="179" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">Cross-Pollination • MechVUS</text>
+
+  <!-- Card 2: Applied ML & NLP Research -->
+  <rect x="299" y="0" width="282" height="196" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="299" y="0" width="282" height="4" rx="2" fill="#38BDF8"/>
+  <rect x="319" y="20" width="34" height="34" rx="8" fill="#0C2D48" stroke="#0284C7" stroke-opacity="0.5"/>
+  <text x="336" y="42" text-anchor="middle" fill="#38BDF8" font-family="system-ui, sans-serif" font-size="16" font-weight="700">🧬</text>
+  <text x="363" y="34" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700">Applied ML &amp; NLP</text>
+  <text x="363" y="51" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11">FINE-TUNING • FORECASTING</text>
+  <text x="319" y="78" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12.5">• 95.0% GriceBench DPO (vs 89.1%)</text>
+  <text x="319" y="98" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12.5">• Prophet + CUSUM clinical decay</text>
+  <text x="319" y="118" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12.5">• PyTorch segmentation &amp; RL sims</text>
+  <line x1="319" y1="142" x2="561" y2="142" stroke="#1E293B" stroke-width="1"/>
+  <text x="319" y="162" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">GriceBench (HF) • RaktaSetu NOOR</text>
+  <text x="319" y="179" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">FrameAnalysis • Rescue-RL</text>
+
+  <!-- Card 3: Production SaaS & Data -->
+  <rect x="598" y="0" width="282" height="196" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="598" y="0" width="282" height="4" rx="2" fill="#A855F7"/>
+  <rect x="618" y="20" width="34" height="34" rx="8" fill="#2E1065" stroke="#9333EA" stroke-opacity="0.5"/>
+  <text x="635" y="42" text-anchor="middle" fill="#C084FC" font-family="system-ui, sans-serif" font-size="16" font-weight="700">🏗️</text>
+  <text x="662" y="34" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700">Production SaaS &amp; Data</text>
+  <text x="662" y="51" fill="#C084FC" font-family="ui-monospace, monospace" font-size="11">MULTI-TENANT • K8S • ETL</text>
+  <text x="618" y="78" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12.5">• Go + Chi + Next.js + Redis WS</text>
+  <text x="618" y="98" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12.5">• Docker Compose &amp; K8s manifests</text>
+  <text x="618" y="118" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12.5">• Anomaly-aware star-schema ETL</text>
+  <line x1="618" y1="142" x2="860" y2="142" stroke="#1E293B" stroke-width="1"/>
+  <text x="618" y="162" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">MediGuard • MediFlow</text>
+  <text x="618" y="179" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">BI-Pipeline • OOID_OpsIntel</text>
+</svg>
