@@ -1,126 +1,198 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="Pushkar Prabhath Rayana — AI Systems & Infrastructure" src="./assets/header-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.png" />
+    <img alt="Pushkar Prabhath Rayana — AI Systems & Research Engineer" src="./assets/hero-dark.png" width="100%" />
   </picture>
 </div>
 
 <p align="center">
-  <a href="https://github.com/PushkarPrabhath27">GitHub</a> &nbsp;·&nbsp;
-  <a href="https://huggingface.co/Pushkar27">Hugging Face</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/pushkar-prabhath/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:pushkarprabhathrayana@gmail.com">pushkarprabhathrayana@gmail.com</a>
+  <a href="https://pushk.vercel.app"><strong>Portfolio</strong> (pushk.vercel.app)</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://pypi.org/project/smartroute-ai/"><strong>PyPI</strong> (smartroute-ai)</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://huggingface.co/Pushkar27"><strong>Hugging Face</strong> (Pushkar27)</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/pushkar-prabhath/"><strong>LinkedIn</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:pushkarprabhathrayana@gmail.com"><strong>pushkarprabhathrayana@gmail.com</strong></a>
 </p>
 
 <br/>
 
-## Overview
+## Architecture & Engineering Scope
 
-I design and ship end-to-end AI systems—bridging **model fine-tuning and evaluation** with **multi-tenant backend architecture, strict monorepo boundaries, and containerized deployment**. Across 29 original repositories, every flagship project is built to be read, tested, and operated by an engineering team: CI pipelines, Docker/Kubernetes configs, architecture docs, and reproducible benchmarks.
+I build AI systems across the full lifecycle: from **training and formally evaluating models** to shipping **embeddable Python/TypeScript tooling** and **multi-tenant Go, Next.js, and Kubernetes platforms**. Rather than leaving work as isolated notebooks, my flagship repositories include enforced module boundaries, formal protocol verification, reproducible benchmark suites, and containerized deployment configurations.
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg" />
-    <img alt="Engineering Pillars — LLM Infrastructure, Applied ML, Multi-Tenant SaaS" src="./assets/architecture-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ecosystem-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/ecosystem-light.png" />
+    <img alt="Portfolio Architecture — End-to-End Engineering Map" src="./assets/ecosystem-dark.png" width="100%" />
   </picture>
 </div>
 
 <br/>
 
-## Selected Systems
+## Research & Publications
+
+| Publication / Artifact | Scope & Architecture | Key Outcome |
+|---|---|---|
+| **IEEE NETCRYPT 2026** | *Zero-Shot Deepfake Voice Detection Using Contrastive Learning with Domain-Aligned Augmentations* — audio forensics pipeline detecting synthetic speech from unseen speakers without speaker-specific training data. | Accepted at **IEEE NETCRYPT 2026** (Network & System Security) |
+| [**Secure-Chatroom**](https://github.com/PushkarPrabhath27/Secure-Chatroom) | Two runnable implementations (`baseline/` vs. `secure/`) plus an **IEEE workshop paper** and **ProVerif** formal handshake model (`X25519` + `Ed25519` + `HKDF` + `AES-256-GCM` / `ChaCha20-Poly1305` + `Argon2id`). | **458.3 msg/s** @ 100 clients (`4.0×` baseline) · **2,075-yr** Argon2id crack estimate |
+| [**GriceBench**](https://github.com/PushkarPrabhath27/Research-Model) | 51-file (~15,000+ LOC) **detect → repair → generate** pipeline operationalizing Gricean Maxims: `DeBERTa-v3` detector + `T5-base` / `FAISS 50K` RAG repair + `GPT-2-medium DPO (LoRA)`. | **95.0% cooperative rate** (vs. `89.1%` Mistral-7B) · **0.968** macro F1 · [3 HF models](https://huggingface.co/Pushkar27) |
+
+<br/>
+
+## Live System Proof & Empirical Benchmarks
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/benchmarks-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/benchmarks-light.png" />
+    <img alt="Empirical Evaluation and Codebase Telemetry" src="./assets/benchmarks-dark.png" width="100%" />
+  </picture>
+</div>
+
+<br/>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/PushkarPrabhath27/SmartLLMRouter">SmartRoute</a></strong> &nbsp;·&nbsp; <code>Python</code> <code>SQLite</code> <code>MIT</code></p>
-      <p>In-process, local-first adaptive LLM router distributed as a standard Python package rather than a network proxy. Classifies prompts via a <strong>9-feature heuristic</strong> with zero embedding or API overhead and routes across OpenAI, Anthropic, and Groq.</p>
-      <p><sub>Learns from implicit feedback using per-project EMA reputation scoring across <code>(task_type, complexity, model_tier)</code>; every decision emits a structured explanation.</sub></p>
+      <p><strong><a href="https://github.com/PushkarPrabhath27/SmartLLMRouter">SmartRoute</a> Live Demo</strong> &nbsp;·&nbsp; <code>pip install smartroute-ai</code></p>
+      <a href="https://github.com/PushkarPrabhath27/SmartLLMRouter">
+        <img src="https://raw.githubusercontent.com/PushkarPrabhath27/SmartLLMRouter/main/assets/SmartRoute_Demo.gif" alt="SmartRoute Live Heuristic Routing & SQLite UI Demo" width="100%" />
+      </a>
+      <p><sub>Sub-10ms local heuristic classification, native <code>AsyncIterator</code> streaming across OpenAI/Anthropic/Groq, and closed-loop SQLite WAL reputation UI.</sub></p>
     </td>
     <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/PushkarPrabhath27/Ai-Browser-Agent">Ai-Browser-Agent</a></strong> &nbsp;·&nbsp; <code>TypeScript</code> <code>Monorepo</code> <code>MIT</code></p>
-      <p>Embeddable autonomous web agent architected as a <strong>12-package npm workspace</strong> with enforced module boundaries (<code>dependency-cruiser</code>), strict TypeScript, ESLint, and Husky pre-push gates.</p>
-      <p><sub>Plans and executes multi-step browser workflows with deterministic action grounding, verification, automatic failure recovery, and full execution traces.</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/PushkarPrabhath27/Research-Model">GriceBench</a></strong> &nbsp;·&nbsp; <code>PyTorch</code> <code>DeBERTa-v3</code> <code>T5</code> <code>DPO</code></p>
-      <p>A <strong>detect → repair → generate</strong> pipeline operationalizing Grice's Maxims of Cooperative Conversation. Fine-tunes DeBERTa-v3 for violation detection (<strong>0.955 macro F1</strong>), T5 for repair, and DPO/LoRA for generation.</p>
-      <p><sub>Achieves a <strong>95.0% cooperative response rate</strong> (vs. 89.1% Mistral-7B-Instruct). Three model checkpoints are published on <a href="https://huggingface.co/Pushkar27">Hugging Face</a>.</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/PushkarPrabhath27/AiForGood">RaktaSetu NOOR</a></strong> &nbsp;·&nbsp; <code>FastAPI</code> <code>Next.js 14</code> <code>Prophet</code> <code>OR-Tools</code></p>
-      <p>Clinical forecasting and blood-bank logistics platform for Thalassemia care. Uses <strong>Prophet</strong> to model patient hemoglobin decay curves weeks in advance and <strong>CUSUM</strong> anomaly detection for early alloimmunization alerts.</p>
-      <p><sub>Pairs clinical forecasting with a <strong>Google OR-Tools</strong> expiry-aware inventory matching grid; deployed on AWS Amplify + ECR with CI.</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/PushkarPrabhath27/MediGaurd">MediGuard</a></strong> &nbsp;·&nbsp; <code>Go</code> <code>Next.js 16</code> <code>PostgreSQL</code> <code>Kubernetes</code></p>
-      <p>Multi-tenant predictive maintenance SaaS that forecasts medical equipment failures before operational downtime. Built with a Go + Chi backend, Next.js 16 + React 19 frontend, PostgreSQL, and Redis.</p>
-      <p><sub>Ships with Docker Compose, <strong>Kubernetes manifests</strong>, and a seeded demo tenant for immediate local or cluster evaluation.</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/PushkarPrabhath27/MediFlow">MediFlow</a></strong> &nbsp;·&nbsp; <code>Go 1.23</code> <code>Next.js 15</code> <code>PostgreSQL 16</code> <code>Redis 7</code></p>
-      <p>Real-time hospital asset sharing system built to eliminate inter-department equipment hoarding through live availability boards and structured handoff workflows.</p>
-      <p><sub>Uses <strong>Redis-backed WebSockets</strong> for sub-second state sync alongside JWT auth and strict <code>tenant_id</code> isolation.</sub></p>
+      <p><strong><a href="https://github.com/PushkarPrabhath27/Secure-Chatroom">Secure-Chatroom</a> Load Benchmark</strong> &nbsp;·&nbsp; <code>10 → 100 Clients</code></p>
+      <a href="https://github.com/PushkarPrabhath27/Secure-Chatroom/blob/main/results/tables/perf_load.md">
+        <img src="https://raw.githubusercontent.com/PushkarPrabhath27/Secure-Chatroom/main/results/figures/perf_load_throughput.png" alt="Secure-Chatroom Throughput vs Concurrency Benchmark" width="100%" />
+      </a>
+      <p><sub>Point-to-point encrypted ring scales to <strong>458.3 msg/s</strong> (<code>18.5 ms</code> p50) at 100 concurrent clients while the unencrypted broadcast baseline collapses to <code>116.0 msg/s</code> (<code>636 ms</code> p50).</sub></p>
     </td>
   </tr>
 </table>
 
 <br/>
 
-## Stack & Repository Footprint
+## Flagship Systems
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
-    <img alt="Repository Language Distribution and Technical Stack" src="./assets/metrics-dark.svg" width="100%" />
-  </picture>
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/PushkarPrabhath27/SmartLLMRouter">SmartRoute</a></strong> &nbsp;·&nbsp; <code>Python</code> · <code>PyPI v0.1.1</code> · <code>SQLite WAL</code></p>
+      <p><strong>Problem:</strong> LLM proxy sidecars add 50–200ms network overhead and expose prompt payloads.<br/>
+      <strong>Architecture:</strong> Embeddable Python package using a 9-feature lexical classifier (<code>tiktoken</code> + regex, zero auxiliary LLM calls) with closed-loop EMA reputation updates and SHA-256 prompt hashing.<br/>
+      <strong>Proof:</strong> Strict <code>mypy</code>, fail-open fallback, CI workflow, and live inspection UI.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/PushkarPrabhath27/Ai-Browser-Agent">Ai-Browser-Agent</a></strong> &nbsp;·&nbsp; <code>TypeScript</code> · <code>12-Pkg Monorepo</code></p>
+      <p><strong>Problem:</strong> Autonomous browser agents break silently when DOM state shifts and couple subsystems tightly.<br/>
+      <strong>Architecture:</strong> 12-package npm workspace + application shell with module boundaries enforced by <code>.dependency-cruiser.js</code>, strict TypeScript, ESLint flat config, commitlint, and Husky gates.<br/>
+      <strong>Proof:</strong> Deterministic action grounding, verification, recovery, and execution traces.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/PushkarPrabhath27/Research-Model">GriceBench</a></strong> &nbsp;·&nbsp; <code>PyTorch</code> · <code>DeBERTa-v3</code> · <code>T5</code> · <code>DPO</code></p>
+      <p><strong>Problem:</strong> Instruction-tuned LLMs routinely violate conversational maxims (over-verbosity, hallucinated facts, off-topic replies).<br/>
+      <strong>Architecture:</strong> LoRA DPO generator (GPT-2-medium) → DeBERTa-v3 multi-label detector → router dispatching Relation errors to FAISS 50K RAG and Quantity/Quality/Manner errors to T5-base.<br/>
+      <strong>Proof:</strong> 95.0% cooperative rate, 0.968 detector F1, Dockerized FastAPI, 3 HF models.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/PushkarPrabhath27/AiForGood">RaktaSetu NOOR</a></strong> &nbsp;·&nbsp; <code>FastAPI</code> · <code>Next.js 14</code> · <code>AWS</code></p>
+      <p><strong>Problem:</strong> 200,000+ Thalassemia patients in India face reactive blood-donor searches every 21 days.<br/>
+      <strong>Architecture:</strong> Prophet models per-patient hemoglobin decay curves weeks ahead; CUSUM flags early alloimmunization; Google OR-Tools optimizes expiry-aware inter-bank transfers.<br/>
+      <strong>Proof:</strong> Full backend/frontend separation, CI workflows, AWS Amplify + ECR deployment.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/PushkarPrabhath27/MediGaurd">MediGuard</a></strong> &nbsp;·&nbsp; <code>Go</code> · <code>Next.js 16</code> · <code>PostgreSQL</code> · <code>Kubernetes</code></p>
+      <p><strong>Problem:</strong> Unplanned clinical equipment failures create critical hospital downtime.<br/>
+      <strong>Architecture:</strong> Multi-tenant SaaS with Go backend, Next.js 16 + React 19 dashboard, health scoring, automated SLA work orders, and Redis alerting.<br/>
+      <strong>Proof:</strong> Ships with Docker Compose, Kubernetes manifests (<code>k8s/</code>), demo video, and seeded tenant.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/PushkarPrabhath27/MediFlow">MediFlow</a></strong> &nbsp;·&nbsp; <code>Go 1.23</code> · <code>Next.js 15</code> · <code>Redis 7</code></p>
+      <p><strong>Problem:</strong> Hospital departments hoard critical shared devices due to zero cross-unit visibility.<br/>
+      <strong>Architecture:</strong> Go <code>chi</code> + <code>sqlx</code> API with PostgreSQL 16, Redis Pub/Sub WebSocket sync for live availability boards, JWT auth, and <code>tenant_id</code> isolation.<br/>
+      <strong>Proof:</strong> Structured request-to-return asset lifecycle and utilization analytics.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/PushkarPrabhath27/Secure-Chatroom">Secure-Chatroom</a></strong> &nbsp;·&nbsp; <code>Python</code> · <code>ProVerif</code> · <code>LaTeX</code></p>
+      <p><strong>Problem:</strong> Quantifying security vs. throughput tradeoffs in authenticated encrypted messaging.<br/>
+      <strong>Architecture:</strong> Side-by-side <code>baseline/</code> vs. <code>secure/</code> (X25519 ECDH, Ed25519 auth, HKDF, monotonic-nonce AES-256-GCM / ChaCha20-Poly1305, periodic re-keying, Argon2id).<br/>
+      <strong>Proof:</strong> ProVerif formal proof, MITM/replay/nonce-reuse tests, 4.37ms handshake, IEEE paper.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/PushkarPrabhath27/MechVUS-Agentic-ACMG">MechVUS-Agentic-ACMG</a></strong> &nbsp;·&nbsp; <code>Python</code> · <code>AlphaFold</code> · <code>Monte Carlo</code></p>
+      <p><strong>Problem:</strong> Resolving genetic Variants of Uncertain Significance (VUS) requires synthesizing structural, population, and pathway evidence.<br/>
+      <strong>Architecture:</strong> 12-module pipeline (<code>M01–M12</code>) chaining AlphaFold ΔΔG stability, Pfam domains, gnomAD, ClinVar, REVEL/AlphaMissense, Reactome/STRING, HPO, and Monte Carlo ACMG scoring.<br/>
+      <strong>Proof:</strong> ClinVar retrospective validation scripts and grounded JSON/HTML clinical reports.</p>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-## Additional Systems & Archive
+## Complete Repository Catalog
 
-<details>
-<summary><strong>Additional Flagship & Research Projects (4)</strong></summary>
+Every substantive project across my GitHub account, grouped by engineering domain so visitors can inspect the full scope of work at a glance.
 
-<br/>
+### Applied ML, Simulation & Computer Vision
 
-| System | Summary | Stack |
-|---|---|---|
-| [**Research Cross-Pollination Engine**](https://github.com/PushkarPrabhath27/ResearchCrossPollinationEngine) | 4-agent LangChain swarm over ChromaDB connecting methodologies across unrelated scientific domains using a Novelty–Feasibility–Impact scoring formula | `Python` · `LangChain` · `ChromaDB` · `Apache 2.0` |
-| [**MechVUS-Agentic-ACMG**](https://github.com/PushkarPrabhath27/MechVUS-Agentic-ACMG) | Autonomous clinical genomics pipeline resolving Variants of Uncertain Significance (VUS) via Monte Carlo uncertainty simulation and LLM ACMG classification | `Python` · `Monte Carlo` · `LLM` |
-| [**NFT_TrustScore**](https://github.com/PushkarPrabhath27/NFT_TrustScore) | Smart contract trust scoring, risk analytics, and automated fraud detection dashboard backed by Ethers.js and OpenSea/Alchemy APIs | `React` · `Node/Express` · `Ethers.js` |
-| [**LaymanSQL**](https://github.com/PushkarPrabhath27/LaymanSQL) | No-code natural-language-to-SQL interface supporting English, Hindi, and Bengali queries via NLTK | `Python` · `Flask` · `NLTK` |
-
-</details>
-
-<details>
-<summary><strong>Complete Repository Index (15 Additional Builds)</strong></summary>
-
-<br/>
-
-| Domain | Repository | Description | Stack |
+| Repository | Purpose & Architecture | Key Capabilities & Metrics | Stack |
 |---|---|---|---|
-| **AI / ML & RL** | [**ai-engineering-from-scratch**](https://github.com/PushkarPrabhath27/ai-engineering-from-scratch) | First-principles implementations of core AI/ML architectures and training loops | `Python` |
-| **AI / ML & RL** | [**earthquake-rescue-env**](https://github.com/PushkarPrabhath27/earthquake-rescue-env) | Multi-agent RL simulation coordinating drone and ground rover post-earthquake rescue | `Python` |
-| **AI / ML & RL** | [**EduSynth**](https://github.com/PushkarPrabhath27/EduSynth) | Autonomous media synthesis platform for educational content generation | `Python` |
-| **AI / ML & RL** | [**ImageAnalysis (FrameAnalysis)**](https://github.com/PushkarPrabhath27/ImageAnalysis) | Custom PyTorch CNN with an annotation interface for binary image segmentation | `Python` · `PyTorch` |
-| **AI / ML & RL** | [**AmazonProduct-Categorization**](https://github.com/PushkarPrabhath27/AmazonProduct-Categorization-Using-NLP-and-Transformer-Models) | Transformer-based text classification pipeline for e-commerce product categorization | `Python` · `NLP` |
-| **AI / ML & RL** | [**WEB-for-ALL**](https://github.com/PushkarPrabhath27/WEB-for-ALL) | Real-time accessibility engine transforming text, speech, image, and video via CV + NLP | `JavaScript` |
-| **Data & ETL** | [**BI-Pipeline-with-Anomaly-Detection**](https://github.com/PushkarPrabhath27/BI-Pipeline-with-Anomaly-Detection) | End-to-end ETL pipeline with Z-score and Isolation Forest outlier detection | `Python` |
-| **Data & ETL** | [**OOID_OpsIntelligence**](https://github.com/PushkarPrabhath27/OOID_OpsIntelligence) | Oilfield production star-schema ETL with Power BI and Streamlit KPI dashboards | `Python` · `PostgreSQL` |
-| **Data & ETL** | [**AnovaAnalysis**](https://github.com/PushkarPrabhath27/AnovaAnalysis) | Flask statistical analysis web app with automated ANOVA variable detection | `Python` · `Flask` |
-| **Full-Stack** | [**Secure-Chatroom**](https://github.com/PushkarPrabhath27/Secure-Chatroom) | Encrypted real-time chatroom application | `Python` |
-| **Full-Stack** | [**NFT-TrueMarketPriceAL**](https://github.com/PushkarPrabhath27/NFT-TrueMarketPriceAL) | Seller trust evaluation and dynamic price prediction system | `TypeScript` |
-| **Full-Stack** | [**Pushkar_Portfolio**](https://github.com/PushkarPrabhath27/Pushkar_Portfolio) / [**Portfolio**](https://github.com/PushkarPrabhath27/Portfolio) | Personal portfolio web applications | `TypeScript` |
-| **Full-Stack** | [**AV.SC.U4CSE23135**](https://github.com/PushkarPrabhath27/AV.SC.U4CSE23135) | Staged full-stack coursework implementation | `TypeScript` |
-| **Archive** | [**Metamorphack**](https://github.com/PushkarPrabhath27/Metamorphack) | Hackathon project | `Full-Stack` |
-| **Archive** | [**sqlhelper**](https://github.com/PushkarPrabhath27/sqlhelper) / [**sql_interpreter**](https://github.com/PushkarPrabhath27/sql_interpreter) / [**bugsss**](https://github.com/PushkarPrabhath27/bugsss) | Early NL-to-SQL prototypes that evolved into LaymanSQL | `Python` |
+| [**ResearchCrossPollinationEngine**](https://github.com/PushkarPrabhath27/ResearchCrossPollinationEngine) | Multi-agent RAG engine discovering cross-disciplinary research analogies across scientific silos | 4-agent LangChain swarm (Domain Specialist, Cross-Domain Explorer, Methodology Translator, Scientific Critic) over ChromaDB + SPECTER embeddings with Novelty–Feasibility–Impact scoring | `Python` · `LangChain` · `ChromaDB` |
+| [**earthquake-rescue-env**](https://github.com/PushkarPrabhath27/earthquake-rescue-env) | OpenEnv-compatible post-disaster multimodal RL simulation environment | Seeded `64×64` procedural urban rubble grid coordinating aerial drone scouting and rover shortest-path rescue; graded easy/medium/hard tasks & FastAPI `/reset` `/step` server | `Python` · `FastAPI` · `Docker` |
+| [**EduSynth**](https://github.com/PushkarPrabhath27/EduSynth) | Zero-shot autonomous educational video synthesis engine | Cognitive intent analyzer compiles prompts through a Semantic Scene Reconstruction & Intermediate Representation (IR) layer into ManimCE animations and FFmpeg MP4s | `Python` · `ManimCE` · `FFmpeg` |
+| [**AmazonProduct-Categorization**](https://github.com/PushkarPrabhath27/AmazonProduct-Categorization-Using-NLP-and-Transformer-Models) | 15-class e-commerce text classification & interpretability pipeline | Benchmarks DistilBERT against GridSearchCV Logistic Regression over 50k TF-IDF unigrams/bigrams; **96.92% test accuracy**, **96.47% Macro F1**, **99.45% Top-3** | `Python` · `PyTorch` · `DistilBERT` |
+| [**ImageAnalysis (FrameAnalysis)**](https://github.com/PushkarPrabhath27/ImageAnalysis) | Automated RGB image segmentation & active-learning annotation suite | Integrates a custom PyTorch CNN segmentation backend with polygon annotation UI, uncertainty visualization, video frame extraction, and Docker deployment | `Python` · `PyTorch` · `Flask` |
+| [**WEB-for-ALL**](https://github.com/PushkarPrabhath27/WEB-for-ALL) | Real-time digital accessibility browser extension & multimodal converter | Combines CV image description, NLP text simplification, TTS narration, voice commands, and contrast enhancement for sensory/motor accessibility | `JavaScript` · `Webpack` · `Jest` |
+
+### Data Engineering, BI & Statistical Platforms
+
+| Repository | Purpose & Architecture | Key Capabilities & Metrics | Stack |
+|---|---|---|---|
+| [**BI-Pipeline-with-Anomaly-Detection**](https://github.com/PushkarPrabhath27/BI-Pipeline-with-Anomaly-Detection) | **DataSentinel** — Industrial IoT Medallion (Bronze → Silver → Gold) ETL & reliability platform | Built on NASA CMAPSS telemetry; **2-of-3 consensus anomaly engine** (rolling Z-score, Isolation Forest, Tukey IQR), linear RUL estimation, 0–100 asset health scores & dual Streamlit views | `Python` · `PostgreSQL` · `Streamlit` |
+| [**OOID_OpsIntelligence**](https://github.com/PushkarPrabhath27/OOID_OpsIntelligence) | Quantitative oilfield operations & basin telemetry intelligence HUD | Star-schema warehouse modeling US basins (Permian, Bakken, North Slope) with 3D Pydeck geospatial meshes, 12-month rolling KPIs, and statistical outlier detection | `Python` · `Pydeck` · `PostgreSQL` |
+| [**AnovaAnalysis**](https://github.com/PushkarPrabhath27/AnovaAnalysis) | Jamovi-inspired statistical analysis web application | Automated variable type detection (continuous/categorical/ordinal), assumption checks, factorial ANOVA/ANCOVA, post-hoc tests (Tukey HSD, Holm, Scheffe), effect sizes (`η²`, `ω²`), and APA reports | `Python` · `Flask` · `SciPy` |
+
+### Distributed Systems, Web3 & Natural-Language Tooling
+
+| Repository | Purpose & Architecture | Key Capabilities & Metrics | Stack |
+|---|---|---|---|
+| [**AV.SC.U4CSE23135**](https://github.com/PushkarPrabhath27/AV.SC.U4CSE23135) | 7-stage distributed campus notification platform engineered for 50,000+ students | Distributed monorepo (`Next.js` + `Node/TS` + telemetry middleware) with Socket.io delivery, Write-Through Redis caching, 1,000-recipient async batch chunking, and `O(log n)` Min-Heap priority inbox | `TypeScript` · `Next.js` · `PostgreSQL` |
+| [**NFT_TrustScore**](https://github.com/PushkarPrabhath27/NFT_TrustScore) | Smart contract trust, fraud analytics & live market intelligence dashboard | React + MUI interface backed by Node/Express, WebSockets, Ethers.js, and OpenSea/Alchemy APIs for real-time contract risk evaluation | `JavaScript` · `React` · `Ethers.js` |
+| [**NFT-TrueMarketPriceAL**](https://github.com/PushkarPrabhath27/NFT-TrueMarketPriceAL) | Seller trustworthiness evaluation & dynamic pricing engine | TypeScript backend + React frontend with explainable scoring modules, WebSocket updates, and Hathor Network nano-contract integration blueprints | `TypeScript` · `Web3.js` · `MongoDB` |
+| [**LaymanSQL**](https://github.com/PushkarPrabhath27/LaymanSQL) | No-code multilingual natural-language-to-SQL interface | Translates plain-language queries in English, Hindi, and Bengali into SQL operations over uploaded CSVs/databases via NLTK and Flask | `Python` · `Flask` · `NLTK` |
+
+<details>
+<summary><strong>Additional Supporting Repositories (Portfolio, Study Workspace & Early Seeds)</strong></summary>
+
+<br/>
+
+| Repository | Description | Stack |
+|---|---|---|
+| [**Pushkar_Portfolio**](https://github.com/PushkarPrabhath27/Pushkar_Portfolio) / [**Portfolio**](https://github.com/PushkarPrabhath27/Portfolio) | Terminal-themed developer portfolio deployed live at [pushk.vercel.app](https://pushk.vercel.app) featuring boot-sequence Framer Motion animations and Lenis smooth scrolling | `Next.js 16` · `React 19` · `Tailwind v4` |
+| [**ai-engineering-from-scratch**](https://github.com/PushkarPrabhath27/ai-engineering-from-scratch) | Forked and customized 503-lesson, 20-phase open-source AI engineering curriculum workspace with automated site/count sync workflows | `Python` · `Vercel` |
+| [**sql_interpreter**](https://github.com/PushkarPrabhath27/sql_interpreter) / [**sqlhelper**](https://github.com/PushkarPrabhath27/sqlhelper) | Early Flask natural-language query prototypes that served as the foundation for LaymanSQL | `Python` · `Flask` |
 
 </details>
+
+<br/>
+
+## Technical Stack
+
+| Domain | Technologies |
+|---|---|
+| **Languages** | `Python` · `TypeScript` · `Go` · `JavaScript` · `SQL` |
+| **ML, NLP & Research** | `PyTorch` · `Hugging Face Transformers` · `DeBERTa-v3` · `T5` · `DPO / LoRA` · `Prophet` · `Google OR-Tools` · `SciPy / Scikit-learn` |
+| **LLM Infra & Agents** | `LangChain` · `ChromaDB` · `FAISS` · `OpenAI / Anthropic / Groq APIs` · `tiktoken` · `OpenEnv` |
+| **Backend & Frontend** | `FastAPI` · `Go (chi / sqlx)` · `Next.js 14–16` · `React 19` · `Flask` · `WebSockets / Socket.io` |
+| **Data & Infrastructure** | `PostgreSQL` · `Redis (Pub/Sub)` · `SQLite WAL` · `Docker` · `Kubernetes` · `AWS (Amplify / ECR)` · `GitHub Actions` |
