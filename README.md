@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.png" />
-    <img alt="Pushkar Prabhath Rayana — AI Systems & Research Engineer" src="./assets/hero-dark.png" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-animated-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-animated-light.svg" />
+    <img alt="Pushkar Prabhath Rayana — Animated Workstation, Audio Spectrogram & Routing Topology" src="./assets/hero-animated-dark.svg" width="100%" />
   </picture>
 </div>
 
@@ -18,17 +18,82 @@
   <a href="mailto:pushkarprabhathrayana@gmail.com"><strong>pushkarprabhathrayana@gmail.com</strong></a>
 </p>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake.svg" />
+    <img alt="GitHub Contribution Graph Snake" src="./assets/github-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
 <br/>
 
 ## Architecture & Engineering Scope
 
-I build AI systems across the full lifecycle: from **training and formally evaluating models** to shipping **embeddable Python/TypeScript tooling** and **multi-tenant Go, Next.js, and Kubernetes platforms**. Rather than leaving work as isolated notebooks, my flagship repositories include enforced module boundaries, formal protocol verification, reproducible benchmark suites, and containerized deployment configurations.
+I build AI systems across the full lifecycle: from **training and formally evaluating models** to shipping **embeddable Python/TypeScript tooling** and **multi-tenant Go, Next.js, and Kubernetes platforms**. Rather than leaving work as isolated notebooks, my flagship repositories carry enforced monorepo boundaries, ProVerif formal protocol verification, reproducible benchmark suites, and containerized deployment configurations.
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/ecosystem-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/ecosystem-light.png" />
-    <img alt="Portfolio Architecture — End-to-End Engineering Map" src="./assets/ecosystem-dark.png" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/topology-animated-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/topology-animated-light.svg" />
+    <img alt="Animated System Architecture Topology" src="./assets/topology-animated-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</div>
+
+## Live Product Demos & Measured Benchmarks
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/PushkarPrabhath27/SmartLLMRouter">SmartRoute</a></strong> &nbsp;·&nbsp; <code>pip install smartroute-ai</code></p>
+      <a href="https://github.com/PushkarPrabhath27/SmartLLMRouter">
+        <img src="https://raw.githubusercontent.com/PushkarPrabhath27/SmartLLMRouter/main/assets/SmartRoute_Demo.gif" alt="SmartRoute Live Heuristic Routing & SQLite UI Demo" width="100%" />
+      </a>
+      <p><sub>In-process Python router with &lt;10ms lexical classification, native <code>AsyncIterator</code> streaming across OpenAI/Anthropic/Groq, and closed-loop SQLite WAL reputation UI.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/PushkarPrabhath27/MediGaurd">MediGuard</a></strong> &nbsp;·&nbsp; <code>Go</code> · <code>Next.js 16</code> · <code>K8s</code></p>
+      <a href="https://github.com/PushkarPrabhath27/MediGaurd">
+        <img src="./assets/mediguard-demo.gif" alt="MediGuard Multi-Tenant Clinical Asset Intelligence Demo" width="100%" />
+      </a>
+      <p><sub>Multi-tenant hospital reliability SaaS featuring live equipment health scores (<code>92/100</code>), automated SLA work orders, and <code>MediMind v4.2</code> predictive failure alerts.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/PushkarPrabhath27/OOID_OpsIntelligence">OOID Ops Intelligence</a></strong> &nbsp;·&nbsp; <code>Python</code> · <code>Pydeck</code> · <code>PostgreSQL</code></p>
+      <a href="https://github.com/PushkarPrabhath27/OOID_OpsIntelligence">
+        <img src="./assets/ooid-demo.gif" alt="OOID Oilfield Telemetry Stealth HUD Demo" width="100%" />
+      </a>
+      <p><sub>Quantitative oilfield telemetry platform modeling Permian, Bakken &amp; North Slope basins in a star-schema warehouse with interactive state drilldowns and pipeline health monitoring.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/PushkarPrabhath27/Secure-Chatroom">Secure-Chatroom</a></strong> &nbsp;·&nbsp; <code>10 → 100 Clients</code> · <code>ProVerif</code></p>
+      <a href="https://github.com/PushkarPrabhath27/Secure-Chatroom/blob/main/results/tables/perf_load.md">
+        <img src="https://raw.githubusercontent.com/PushkarPrabhath27/Secure-Chatroom/main/results/figures/perf_load_throughput.png" alt="Secure-Chatroom Throughput vs Concurrency Benchmark" width="100%" />
+      </a>
+      <p><sub>Point-to-point encrypted ring scales to <strong>458.3 msg/s</strong> (<code>18.5 ms</code> p50) at 100 concurrent clients while the unencrypted broadcast baseline collapses to <code>116.0 msg/s</code> (<code>636 ms</code> p50).</sub></p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/benchmarks-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/benchmarks-light.png" />
+    <img alt="Empirical Evaluation and Codebase Telemetry" src="./assets/benchmarks-dark.png" width="100%" />
   </picture>
 </div>
 
@@ -42,40 +107,42 @@ I build AI systems across the full lifecycle: from **training and formally evalu
 | [**Secure-Chatroom**](https://github.com/PushkarPrabhath27/Secure-Chatroom) | Two runnable implementations (`baseline/` vs. `secure/`) plus an **IEEE workshop paper** and **ProVerif** formal handshake model (`X25519` + `Ed25519` + `HKDF` + `AES-256-GCM` / `ChaCha20-Poly1305` + `Argon2id`). | **458.3 msg/s** @ 100 clients (`4.0×` baseline) · **2,075-yr** Argon2id crack estimate |
 | [**GriceBench**](https://github.com/PushkarPrabhath27/Research-Model) | 51-file (~15,000+ LOC) **detect → repair → generate** pipeline operationalizing Gricean Maxims: `DeBERTa-v3` detector + `T5-base` / `FAISS 50K` RAG repair + `GPT-2-medium DPO (LoRA)`. | **95.0% cooperative rate** (vs. `89.1%` Mistral-7B) · **0.968** macro F1 · [3 HF models](https://huggingface.co/Pushkar27) |
 
-<br/>
+### Interactive Architecture Diagrams
 
-## Live System Proof & Empirical Benchmarks
+```mermaid
+flowchart LR
+    subgraph GriceBench["GriceBench — Cooperative Dialogue Pipeline (95.0% Cooperative Rate)"]
+      direction LR
+      U["Prompt Context"] --> DPO["GPT-2-medium DPO (LoRA 0.7%)"]
+      DPO --> DET["DeBERTa-v3 Detector (0.968 Macro F1)"]
+      DET -- "Clean" --> OUT["Verified Output"]
+      DET -- "Relation Violation" --> RAG["FAISS 50K RAG Regeneration"]
+      DET -- "Quantity / Quality / Manner" --> T5["T5-base Repair Editor"]
+      RAG --> OUT
+      T5 --> OUT
+    end
+```
+
+```mermaid
+flowchart LR
+    subgraph RaktaSetu["RaktaSetu NOOR — Predictive Thalassemia Care & Logistics (AWS Amplify + ECR)"]
+      direction LR
+      P["Patient Hb History"] --> PROPHET["Prophet Decay Forecaster"]
+      P --> CUSUM["CUSUM Alloimmunization Detector"]
+      PROPHET --> CIRCLE["RaktaMitra 8-Donor Guardian Circles"]
+      CUSUM --> CIRCLE
+      GRID["City Blood Bank Inventory"] --> ORTOOLS["Google OR-Tools Expiry-Aware Solver"]
+      CIRCLE --> ORTOOLS
+    end
+```
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/benchmarks-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/benchmarks-light.png" />
-    <img alt="Empirical Evaluation and Codebase Telemetry" src="./assets/benchmarks-dark.png" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
   </picture>
 </div>
-
-<br/>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/PushkarPrabhath27/SmartLLMRouter">SmartRoute</a> Live Demo</strong> &nbsp;·&nbsp; <code>pip install smartroute-ai</code></p>
-      <a href="https://github.com/PushkarPrabhath27/SmartLLMRouter">
-        <img src="https://raw.githubusercontent.com/PushkarPrabhath27/SmartLLMRouter/main/assets/SmartRoute_Demo.gif" alt="SmartRoute Live Heuristic Routing & SQLite UI Demo" width="100%" />
-      </a>
-      <p><sub>Sub-10ms local heuristic classification, native <code>AsyncIterator</code> streaming across OpenAI/Anthropic/Groq, and closed-loop SQLite WAL reputation UI.</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/PushkarPrabhath27/Secure-Chatroom">Secure-Chatroom</a> Load Benchmark</strong> &nbsp;·&nbsp; <code>10 → 100 Clients</code></p>
-      <a href="https://github.com/PushkarPrabhath27/Secure-Chatroom/blob/main/results/tables/perf_load.md">
-        <img src="https://raw.githubusercontent.com/PushkarPrabhath27/Secure-Chatroom/main/results/figures/perf_load_throughput.png" alt="Secure-Chatroom Throughput vs Concurrency Benchmark" width="100%" />
-      </a>
-      <p><sub>Point-to-point encrypted ring scales to <strong>458.3 msg/s</strong> (<code>18.5 ms</code> p50) at 100 concurrent clients while the unencrypted broadcast baseline collapses to <code>116.0 msg/s</code> (<code>636 ms</code> p50).</sub></p>
-    </td>
-  </tr>
-</table>
-
-<br/>
 
 ## Flagship Systems
 
@@ -113,7 +180,7 @@ I build AI systems across the full lifecycle: from **training and formally evalu
       <p><strong><a href="https://github.com/PushkarPrabhath27/MediGaurd">MediGuard</a></strong> &nbsp;·&nbsp; <code>Go</code> · <code>Next.js 16</code> · <code>PostgreSQL</code> · <code>Kubernetes</code></p>
       <p><strong>Problem:</strong> Unplanned clinical equipment failures create critical hospital downtime.<br/>
       <strong>Architecture:</strong> Multi-tenant SaaS with Go backend, Next.js 16 + React 19 dashboard, health scoring, automated SLA work orders, and Redis alerting.<br/>
-      <strong>Proof:</strong> Ships with Docker Compose, Kubernetes manifests (<code>k8s/</code>), demo video, and seeded tenant.</p>
+      <strong>Proof:</strong> Ships with Docker Compose, Kubernetes manifests (<code>k8s/</code>), full demo video, and seeded tenant.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong><a href="https://github.com/PushkarPrabhath27/MediFlow">MediFlow</a></strong> &nbsp;·&nbsp; <code>Go 1.23</code> · <code>Next.js 15</code> · <code>Redis 7</code></p>
@@ -141,8 +208,6 @@ I build AI systems across the full lifecycle: from **training and formally evalu
 <br/>
 
 ## Complete Repository Catalog
-
-Every substantive project across my GitHub account, grouped by engineering domain so visitors can inspect the full scope of work at a glance.
 
 ### Applied ML, Simulation & Computer Vision
 
@@ -188,6 +253,16 @@ Every substantive project across my GitHub account, grouped by engineering domai
 <br/>
 
 ## Technical Stack
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,go,pytorch,react,nextjs,fastapi,flask,postgres,redis,docker,kubernetes,aws,git,linux&theme=dark&perline=16" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,go,pytorch,react,nextjs,fastapi,flask,postgres,redis,docker,kubernetes,aws,git,linux&theme=light&perline=16" />
+    <img alt="Core Engineering Stack" src="https://skillicons.dev/icons?i=py,ts,js,go,pytorch,react,nextjs,fastapi,flask,postgres,redis,docker,kubernetes,aws,git,linux&theme=dark&perline=16" />
+  </picture>
+</div>
+
+<br/>
 
 | Domain | Technologies |
 |---|---|
